@@ -1,9 +1,4 @@
-Trabalho de Jogo - GODOT (Alunos: Maryelen Westarb, Oliver Peters, Nilton Augusto Nascimento)
+# Trabalho de Jogo - GODOT (Alunos: Maryelen Westarb, Oliver Peters, Nilton Augusto Nascimento)
 
-Objetivos
-Montagem de jogo com tema livre utilizando GODOT;
-Apresentar o jogo funcionando e o código;
-Aplicar o conhecimento adquirido;
-
-Introdução
-Tema é livre, podendo ser uma releitura de algum jogo ou um tema totalmente novo, um tema escolhido a partir de buscas na internet.
+O jogo foi criado livremente, desenhamos os personagens, inimigos e cenário. Desenvolvimento feito no GODOT (GDScript). 
+O jogo consiste no Rickaiama tentando chegar a próxima fase, para conseguir o jogador precisa passar pelos obstáculos/inimigos (tubarões e bombas).
