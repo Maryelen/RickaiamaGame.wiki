@@ -13,4 +13,4 @@ O jogo consiste no personagem principal: Rickaiama tentando chegar a próxima fa
 * O jogo roda no software GODOT.
 
 
-Alunos: Maryelen Westarb, Oliver Peters, Nilton Augusto Nascimento
+Alunos: Maryelen Westarb, Oliver Peters, Nilton Augusto Soares Neto
