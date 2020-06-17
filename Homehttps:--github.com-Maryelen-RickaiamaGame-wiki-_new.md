@@ -1,4 +1,4 @@
-# Trabalho de Jogo - GODOT 
+# Trabalho de Jogos - GODOT 
 
 Jogo criado livremente baseados nos requisitos abaixo: 
 * Personagem principal
