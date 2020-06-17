@@ -12,7 +12,7 @@ O jogo consiste no personagem principal: Rickaiama tentando chegar a próxima fa
 
 * O jogo roda no software GODOT.
 
-O jogo acontece em um cenário urbano, possui um personagem principal chamado: Rickaiama. O jogo tem como objetivo passar de fase, para isso o jogador precisa utilizar a tecla up para pular para o próximo "chão" e o jogador deve desviar dos inimigos (tubarões) e dos obstáculos (bombas). Rickaiama pode se alimentar de pão de queijos pelo caminho, jogador precisa enconstar no item. 
+O jogo acontece em um cenário urbano, possui um personagem principal chamado: Rickaiama. O jogo tem como objetivo passar de fase, para isso o jogador precisa utilizar a tecla up para pular para o próximo "chão" e o jogador deve desviar dos inimigos (tubarões) e dos obstáculos (bombas). Rickaiama pode se "alimentar" de pães de queijos pelo caminho, jogador precisa enconstar no item. 
 * O jogo possui trilha sonora, para movimentação e colisão. 
 * Se o personagem cair ele morre, se ele encostar 3x no inimigo ou obstáculo ele morre.
 
